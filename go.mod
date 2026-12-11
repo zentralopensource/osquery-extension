@@ -1,6 +1,6 @@
 module github.com/zentralopensource/osquery-extension
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/clbanning/mxj v1.8.4
